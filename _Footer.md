@@ -1,0 +1,1 @@
+Duacord © CoreByte 2021-2022 [Discord](http://cubic-inc.ga/join)
