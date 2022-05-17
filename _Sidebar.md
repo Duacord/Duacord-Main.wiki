@@ -1,5 +1,5 @@
 # Objects
-## * Channel
+* ## Channel
 ## * Guild
 ## * Interaction
 ## * Member
