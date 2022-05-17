@@ -7,7 +7,9 @@
 * Role
 * User
 * Webhook
-## Constructors
+# Constructors
+## Modal
+### [Modal](https://github.com/Duacord/Duacord-Main/wiki/Modal-Constructor)
 ## 
 
 [Discord](https://cubic-inc.ga/join)
