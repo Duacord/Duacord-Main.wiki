@@ -1,22 +1,22 @@
 Constructs a modal
 
-# Modal:SetTitle(Title)
+### Modal:SetTitle(Title)
 Sets the title
 Returns: self
 
-# Modal:SetId(Id)
+### Modal:SetId(Id)
 Sets the modal id
 Returns: self
 
-# Modal:AddComponent(Component)
+### Modal:AddComponent(Component)
 Adds a component
 Returns: self
 
-# Modal:SetCallback(Function)
+### Modal:SetCallback(Function)
 Sets the callback
 Returns: self
 
-# Modal:Export()
+### Modal:Export()
 Exports the modal
 Only used internally
 Returns: Modal data
