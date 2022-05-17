@@ -1,5 +1,5 @@
 # Objects
-* Channel
+* [Channel](https://github.com/Duacord/Duacord-Main/wiki/Channel)
 * Guild
 * Interaction
 * Member
