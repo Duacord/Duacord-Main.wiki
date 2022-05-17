@@ -10,7 +10,7 @@
 # Constructors
 > Components
 > > [ActionRow](https://github.com/Duacord/Duacord-Main/wiki/ActionRow-Constructor)
-> > TextInput
+> > [TextInput](https://github.com/Duacord/Duacord-Main/wiki/TextInput-Constructor)
 > Message
 > > Embed
 > > Message
