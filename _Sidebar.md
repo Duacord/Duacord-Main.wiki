@@ -1,12 +1,12 @@
 # Objects
-> * Channel
-> * Guild
-> * Interaction
-> * Member
-> * Message
-> * Role
-> * User
-> * Webhook
+* Channel
+* Guild
+* Interaction
+* Member
+* Message
+* Role
+* User
+* Webhook
 ## Constructors
 ## 
 
