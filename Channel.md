@@ -1,1 +1,1 @@
-# Channel
+Base channel object
