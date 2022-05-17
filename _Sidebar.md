@@ -9,7 +9,7 @@
 * Webhook
 # Constructors
 > Components
-> > ActionRow
+> > [ActionRow](https://github.com/Duacord/Duacord-Main/wiki/ActionRow-Constructor)
 > > TextInput
 > Message
 > > Embed
