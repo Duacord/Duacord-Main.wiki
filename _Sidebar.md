@@ -11,6 +11,7 @@
 > Components
 > > [ActionRow](https://github.com/Duacord/Duacord-Main/wiki/ActionRow-Constructor)
 > > [TextInput](https://github.com/Duacord/Duacord-Main/wiki/TextInput-Constructor)
+
 > Message
 > > Embed
 > > Message
